@@ -27,9 +27,9 @@ The output should end with this:<br />
 5. Navigate to the following folder: "_{your-7days-to-die-folder}\7DaysToDie_Data\Managed\_".<br />
 6. Copy the following assemblies: "_Assembly-UnityScript-firstpass.dll_", "_System.Core.dll_", "_UnityEngine.dll_", "_mscorlib.dll_"<br />
 7. Paste the copied assemblies to "_D:\deobfuscate\Assemblies\_".<br />
-<br />Now you should be able to open the solution and build the projects.
-**Important note:** We strongly recommend using the "_mscorlib.dll_" assembly from the managed folder. 
-This way you will prevent compatibility issues with versions installed on your system.
+<br />Now you should be able to open the solution and build the projects.<br />
+**Important note:** We strongly recommend using the "_mscorlib.dll_" assembly from the managed folder. <br />
+This way you will prevent compatibility issues with versions installed on your system.<br />
 
 ##3. Optional : Building the SurvivalKit documentation.<br />
 1. Install the [_Sandcastle Help File Builder_](http://shfb.codeplex.com/) and start the "_Sandcastle Help File Builder GUI_".
