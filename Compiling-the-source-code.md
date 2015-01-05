@@ -29,3 +29,11 @@ The output should end with this:<br />
 7. Paste the copied assemblies to "_D:\deobfuscate\Assemblies\_".<br />
 <br />
 Now you should be able to open the solution and build the projects.
+
+##3. Optional : Building the SurvivalKit documentation.<br />
+1. Install the [_Sandcastle Help File Builder_](http://shfb.codeplex.com/) and start the "_Sandcastle Help File Builder GUI_".
+2. In the _File_ menu, select _Open Project_ and navigate to the "_HelpProj.shfbproj_" file.
+3. In the _Documentation_ menu, select _Build Project_.
+
+While building, some warnings of missing types in other assemblies may occur but you can ignore these.
+Once finished, you should see "Build completed successfully" in the last line.
