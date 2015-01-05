@@ -25,7 +25,7 @@ The output should end with this:<br />
 3. Copy the following assemblies: "_Mono.Cecil.dll_", "_Mono.Cecil.Rocks.dll_", "_Assembly-CSharp.deobf.dll_"<br />
 4. Paste the copied assemblies to "_D:\deobfuscate\Assemblies\_".<br />
 5. Navigate to the following folder: "_{your-7days-to-die-folder}\7DaysToDie_Data\Managed\_".<br />
-6. Copy the following assemblies: "_Assembly-UnityScript-firstpass.dll_", "_System.Core.dll_", "_UnityEngine.dll_", "_mscorlib.dll_"<br />
+6. Copy the following assemblies: "_Assembly-UnityScript-firstpass.dll_", "_System.Core.dll_", "_UnityEngine.dll_", "_mscorlib.dll_", "_LogLibrary.dll_"<br />
 7. Paste the copied assemblies to "_D:\deobfuscate\Assemblies\_".<br />
 <br />Now you should be able to open the solution and build the projects.<br />
 **Important note:** We strongly recommend using the "_mscorlib.dll_" assembly from the managed folder. <br />
