@@ -1,7 +1,0 @@
-#  [[Home|/DerPopo/SurvivalKit/wiki]]
-# Regular users[todo]
-## Patching your 7 days to die instance [todo]
-# Plugin developers
-## Creating your own plugin [todo]
-# Survival kit developers
-## [[Compiling the source code|/DerPopo/SurvivalKit/wiki/Compiling-the-source-code]]
