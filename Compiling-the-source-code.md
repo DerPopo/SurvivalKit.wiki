@@ -3,21 +3,8 @@ In this page we will describe how you can compile the source code of the Surviva
 
 
 ##1. Deobfuscating 7 days to die binaries
-In order to compile your source code you need to deobfucate your 7 days to die binary.<br />
-Get the release that matches your 7 days to die version <https://github.com/DerPopo/deobfuscate-7dtd/releases>.<br /><br />
-1. Extract the contents of the release zip into a folder. In this guide we will extract the contents to "_D:\deobfuscate\_".<br />
-2. Navigate to the following folder: "_{your-7days-to-die-folder}\7DaysToDie_Data\Managed\_".<br />
-3. Copy "_Assembly-CSharp.dll_" <br />
-4. Paste the "_Assembly-CSharp.dll_" in the folder of the deobfucator release ("_D:\deobfuscate\_").<br />
-<br />
-5. Deobfucate the assembly using one of the two options:<br />
-5.1. Drag and drop the "_Assembly-CSharp.dll_" on the "_Deobfuscate-Main.exe_" application<br />
-5.2. Run the application using the command line:<br />
-<br />
-The program will show a lot of information, including some errors.<br />
-The output should end with this:<br />
-`INFO : Saving the new assembly to D:\deobfuscate\Assembly-CSharp.deobf.dll ...`<br />
-`INFO : Success.`<br />
+In order to compile your source code you need to deobfuscate your 7 Days to Die binary.<br />
+Information on deobfuscating has been moved to [this page](/DerPopo/SurvivalKit/wiki/Deobfuscating-the-7-Days-to-Die-binary).
 
 ##2. Compiling the SurvivalKit source code.<br />
 1. Check out the trunk of the SurvivalKit. In this guide we will use this folder: "_D:\deobfuscate\Assemblies\_"<br />
